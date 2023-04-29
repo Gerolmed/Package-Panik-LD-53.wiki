@@ -49,9 +49,10 @@ Multiple slots for buildings player can create. Each building built once. Some b
 
 Upgrades may upgrade for specific units. Upgrades impact weight system.
 
-Employee Center -> mail man
-Truck logistic center -> package trucks
-Drone Port -> package drone
+- Employee Center -> mail man
+- Package center -> package trucks
+- Drone Port -> package drone
+
 
 ## Later
 ### Procedural worlds
