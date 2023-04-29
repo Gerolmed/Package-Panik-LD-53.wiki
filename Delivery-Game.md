@@ -78,9 +78,9 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
 
 - Time options: Pause/Play, Normal Speed, Fast Speed O
 
-- Clock
+- Clock V
 
-- Weekday + Week
+- Weekday + Week V
 
 ## Later
 ### Procedural worlds
