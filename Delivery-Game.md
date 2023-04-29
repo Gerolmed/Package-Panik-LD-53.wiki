@@ -1,6 +1,6 @@
 ## Premise
 
-If people are unhappy the player looses.
+If people are unhappy the player looses. City has growing demands
 
 Delivery strategy simulation game.
 Player controls delivery company.
