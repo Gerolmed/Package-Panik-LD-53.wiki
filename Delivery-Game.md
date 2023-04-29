@@ -1,1 +1,19 @@
 ## Premise
+
+Delivery strategy simulation game.
+Player controls delivery company.
+
+City has different districts that need to me unlocked by the player.
+Player has hub that can be upgraded.
+
+There is a city map where you can see and track all deliveries. Player can unlock placeable outposts.
+Each delivery unit has a specific delivery type and count.
+
+Delivery stations can be moved on map but have a cooldown for movement.
+
+### Inputs for delivery system
+delivery type
+
+
+### Hub upgrading
+Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
