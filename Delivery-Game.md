@@ -12,8 +12,11 @@ Each delivery unit has a specific delivery type and count.
 Delivery stations can be moved on map but have a cooldown for movement.
 
 ### Inputs for delivery system
-delivery type (mail, package)
-
+- delivery type (mail, package)
+- individual target delivery size/weight
+- total delivery weight that can be carried
+- total delivery size that can be carried
+- maximum travel distance
 
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
