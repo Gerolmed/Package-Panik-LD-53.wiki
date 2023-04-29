@@ -66,17 +66,17 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
   
 ## UI
 
-- Customer Satisfaction
+- Customer Satisfaction V
 
-- Money
+- Money V
 
-- Hub/Map Toggle
+- Hub/Map Toggle O
 
-- Active Units (per unit type)
+- Active Units (per unit type) V
 
-- Options
+- Options V
 
-- Time options: Pause/Play, Normal Speed, Fast Speed
+- Time options: Pause/Play, Normal Speed, Fast Speed O
 
 - Clock
 
