@@ -64,7 +64,23 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
 
 - Analyst Office -> more insights and analytics only single level
   
+## UI
 
+- Customer Satisfaction
+
+- Money
+
+- Hub/Map Toggle
+
+- Active Units (per unit type)
+
+- Options
+
+- Time options: Pause/Play, Normal Speed, Fast Speed
+
+- Clock
+
+- Weekday + Week
 
 ## Later
 ### Procedural worlds
