@@ -32,8 +32,23 @@ World is hand created. Units always face the moving direction
 - total delivery weight that can be carried
 [- total delivery size that can be carried]
 
+### Units
+- mailman: mail, 1 mails
+  - mailman on bicycle, 3 mails
+  - mail truck, 5 mails
+  - mail truck, 10 mails
+- package truck: packages, 1 packages
+  - package truck, 3 packages
+  - package truck, 5 packages
+  - package truck, 10 packages
+- package drone: packages, 1 package (travel diagonally)
+  - package drone, 5 packages
+
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
 
+Upgrades may upgrade capacity for specific units. Upgrades impact weight system.
 
+
+## Later
 ### Procedural worlds
