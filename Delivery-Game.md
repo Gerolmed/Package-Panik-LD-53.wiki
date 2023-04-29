@@ -11,6 +11,8 @@ Each delivery unit has a specific delivery type and count.
 
 Delivery stations can be moved on map but have a cooldown for movement.
 
+World is hand created. Units always face the moving direction
+
 ### Inputs for delivery system
 - multi target delivery
 - delivery type (mail, package)
@@ -21,3 +23,6 @@ Delivery stations can be moved on map but have a cooldown for movement.
 
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
+
+
+### Procedural worlds
