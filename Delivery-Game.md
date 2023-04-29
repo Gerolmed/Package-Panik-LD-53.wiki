@@ -12,6 +12,7 @@ Each delivery unit has a specific delivery type and count.
 Delivery stations can be moved on map but have a cooldown for movement.
 
 ### Inputs for delivery system
+- multi target delivery
 - delivery type (mail, package)
 - individual target delivery size/weight
 - total delivery weight that can be carried
