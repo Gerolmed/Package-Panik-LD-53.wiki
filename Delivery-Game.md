@@ -1,5 +1,7 @@
 ## Premise
 
+If people are unhappy the player looses.
+
 Delivery strategy simulation game.
 Player controls delivery company.
 
