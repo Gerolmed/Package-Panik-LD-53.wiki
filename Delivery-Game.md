@@ -58,7 +58,7 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
 
 - Employee Center -> mail man
 
-- Package center -> package trucks
+- Warehouse -> package trucks
 
 - Drone Port -> package drone
 
