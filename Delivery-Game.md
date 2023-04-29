@@ -11,6 +11,14 @@ Player has hub that can be upgraded.
 There is a city map where you can see and track all deliveries. Player can unlock placeable outposts.
 Each delivery unit has a specific delivery type and count.
 
+**Daily costs:**
+- rent per outpost
+- unit maintenance costs. 
+- Upgraded building maintenance costs.
+
+**Money Per Delivery:**
+
+
 Delivery stations can be moved on map but have a cooldown for movement.
 
 World is hand created. Units always face the moving direction
@@ -20,8 +28,7 @@ World is hand created. Units always face the moving direction
 - delivery type (mail, package)
 - individual target delivery size/weight
 - total delivery weight that can be carried
-- total delivery size that can be carried
-- maximum travel distance
+[- total delivery size that can be carried]
 
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
