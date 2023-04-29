@@ -83,4 +83,6 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
 - Weekday + Week V
 
 ## Later
+
+### Assign Units to warehouses
 ### Procedural worlds
