@@ -47,8 +47,11 @@ World is hand created. Units always face the moving direction
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
 
-Upgrades may upgrade capacity for specific units. Upgrades impact weight system.
+Upgrades may upgrade for specific units. Upgrades impact weight system.
 
+Employee Center -> mail man
+Truck logistic center -> package trucks
+Drone Port -> package drone
 
 ## Later
 ### Procedural worlds
