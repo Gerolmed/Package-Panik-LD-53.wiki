@@ -12,7 +12,7 @@ Each delivery unit has a specific delivery type and count.
 Delivery stations can be moved on map but have a cooldown for movement.
 
 ### Inputs for delivery system
-delivery type
+delivery type (mail, package)
 
 
 ### Hub upgrading
