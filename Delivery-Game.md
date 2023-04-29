@@ -44,6 +44,13 @@ World is hand created. Units always face the moving direction
 - package drone: packages, 1 package (travel diagonally)
   - package drone, 5 packages
 
+### Analytics
+Player may view a total analytics view for the whole city and a per district view. Possibly window with dropdown.
+individual analytics are:
+- current mail demand
+- current package demand
+- delivery weight distribution
+
 ### Hub upgrading
 Multiple slots for buildings player can create. Each building built once. Some buildings can be upgraded.
 
@@ -52,6 +59,8 @@ Upgrades may upgrade for specific units. Upgrades impact weight system.
 - Employee Center -> mail man
 - Package center -> package trucks
 - Drone Port -> package drone
+- Analyst Office -> more insights and analytics only single level
+  
 
 
 ## Later
